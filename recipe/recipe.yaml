@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: typeline
-  version: "3.2.0"
+  version: "3.3.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name }}-${{ version }}.tar.gz
-  sha256: 98b950af0eadce885ca31a40a4b1ff5df3b42ed51a442376ebf6c9d8133c7a54
+  sha256: bb42b593177b4ff2deb676c9b33e6de35c83beac530d1f0ee7d82d22933ad948
 
 build:
   number: 0
